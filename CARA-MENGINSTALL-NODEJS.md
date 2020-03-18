@@ -8,7 +8,6 @@
 ![](https://1.bp.blogspot.com/-jWc4t_PtlCs/WVtMiNwVotI/AAAAAAAABdg/XV1NZpPORvQ7to3-K12iWTSoK6kbtVv2wCLcBGAs/s1600/3.png)
 
 
-
 ## Untuk mengecek Instalasi, buka Command Prompt dan ketikkan perintah berikut.
 
 node -v untuk mengecek versi Node.js
